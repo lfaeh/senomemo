@@ -13,7 +13,7 @@ A memory and movement game for seniors.
 **Setup:**\
 <img width="3201" height="2249" alt="20261207_143138~2" src="https://github.com/user-attachments/assets/6d9ef22e-7eea-492d-9ae0-d764f8150f54" />
 Turn on the box by pressing and holding on the button on the top left until you hear the jingle and the lights turn on. 
-Configure your settings by using the two buttons on the bottom. The left one controls the difficulty, the right one cycles through the language and mode. The lights indicate which settings are currently selected.\
+Configure your settings by using the two buttons on the bottom. The left one controls the difficulty, the right one cycles through the language and mode. The lights indicate which settings are currently selected.
 
 
 **Game:**\
