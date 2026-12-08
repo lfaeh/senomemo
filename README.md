@@ -5,7 +5,7 @@ A memory and movement game for seniors.
 "SenoMemo ist ein Spiel, welches Senior:innen geistig und körperlich fit hält, indem sie sich spielerisch Anweisungen merken und diese anschliessend ausführen, sodass sie die Freude an der Bewegung nie verlieren.​"
 
 ## Settings:
-- Language (DE, EN, FR)
+- Language (German, English, French)
 - Mode (direction or colour)
 - Difficulty (I-IV)
 
