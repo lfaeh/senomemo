@@ -1,8 +1,8 @@
 # senomemo
-A memory and movement game for seniors.\
+A memory and movement game for seniors.
 
 ## Concept: 
-"SenoMemo ist ein Spiel, welches Senior:innen geistig und körperlich fit hält, indem sie sich spielerisch Anweisungen merken und diese anschliessend ausführen, sodass sie die Freude an der Bewegung nie verlieren.​"\
+"SenoMemo ist ein Spiel, welches Senior:innen geistig und körperlich fit hält, indem sie sich spielerisch Anweisungen merken und diese anschliessend ausführen, sodass sie die Freude an der Bewegung nie verlieren.​"
 
 ## Settings:
 - Language (DE, EN, FR)
@@ -13,17 +13,18 @@ A memory and movement game for seniors.\
 **Setup:**\
 <img width="3201" height="2249" alt="20261207_143138~2" src="https://github.com/user-attachments/assets/6d9ef22e-7eea-492d-9ae0-d764f8150f54" />
 Turn on the box by pressing and holding on the button on the top left until you hear the jingle and the lights turn on. 
-Configure your settings by using the two buttons on the bottom. The left one controls the difficulty, the right one cycles through the language and mode. The lights indicate which settings are currently selected.\\
+Configure your settings by using the two buttons on the bottom. The left one controls the difficulty, the right one cycles through the language and mode. The lights indicate which settings are currently selected.\
+
 
 **Game:**\
 Once you are happy with the settings you selected, short press the top left button again to start the game.
-You will hear a sequence of steps. Your job is to remember the sequence and then ... the steps in the correct order. You will get audio feedback after each step telling you whether the step was correct. If you get a step wrong, you will be given a new sequence to remember. \
+You will hear a sequence of steps. Your job is to remember the sequence and then ... the steps in the correct order. You will get audio feedback after each step telling you whether the step was correct. If you get a step wrong, you will be given a new sequence to remember.
 
-Once you've successfully completed a sequence, you will hear the corresponding success-audio and be given a new sequence. The length of the sequences increases as the game goes on and also depends on your selected difficulty.\
+Once you've successfully completed a sequence, you will hear the corresponding success-audio and be given a new sequence. The length of the sequences increases as the game goes on and also depends on your selected difficulty.
 
-When you've completed all sequences in the game, you will hear yet another audio to inform you that you've completed the game.\
+When you've completed all sequences in the game, you will hear yet another audio to inform you that you've completed the game.
 
-Then you can reconfigure your settings and try again or turn off the game by long pressing the top left button. \
+Then you can reconfigure your settings and try again or turn off the game by long pressing the top left button.
 
 ## Requirements
 **Hardware:**
@@ -44,7 +45,7 @@ Otherwise:\
 - Plug all distance sensors into the corresponding hub slots
 - connect the hub to the secondary arduino
 - put the distance sensors undearneath the steps with the holes
-<img width="941" height="681" alt="image" src="https://github.com/user-attachments/assets/fe685b33-20fd-4b61-bd99-8c5716a91a5c" />\
+<img width="941" height="681" alt="image" src="https://github.com/user-attachments/assets/fe685b33-20fd-4b61-bd99-8c5716a91a5c" />
 
 **Box:**
 - daisy chain all pixels
