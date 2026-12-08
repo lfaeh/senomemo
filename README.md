@@ -41,7 +41,8 @@ Then you can reconfigure your settings and try again or turn off the game by lon
 - a power source for each Arduino\
 
 ## How to build 
-Ideally don't.\
+Ideally don't.
+
 Otherwise:
 
 **Steps:**
