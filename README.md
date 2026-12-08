@@ -41,6 +41,7 @@ Then you can reconfigure your settings and try again or turn off the game by lon
 ## How to build 
 Ideally don't.\
 Otherwise:\
+
 **Steps:**
 - Plug all distance sensors into the corresponding hub slots
 - connect the hub to the secondary arduino
