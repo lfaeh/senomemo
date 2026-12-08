@@ -20,13 +20,13 @@ Configure the settings by using the two buttons on the bottom. The left one cont
 
 **Game:**\
 Once you are happy with the settings you selected, short press the top left button again to start the game.
-You will hear a sequence of steps. Your job is to remember the sequence and then execute the steps in the correct order. You will get audio feedback after each step telling you whether the step was correct. If you get a step wrong, you will be given a new sequence to remember.
+You will hear a sequence of steps (e.g. "Left", "Front", "Back", "Left"). Your job is to remember the sequence and then perform the steps in the correct order. You will get audio feedback after each step telling you whether it was correct. If it's correct, keep going. If you get a step wrong, you fail the sequence and you will be given a new sequence to remember.
 
-Once you've successfully completed a sequence, you will hear the corresponding success-jingle and be given a new sequence. The length of the sequences increases as the game goes on and also depends on your selected difficulty.
+Once you've successfully completed a sequence, you will hear the corresponding success-jingle and be given a new sequence. The length of the sequences increases as the game goes on and also depends on your selected difficulty (the harder, the longer the sequences).
 
-When you've completed all sequences in the game, you will hear yet another audio to inform you that you've completed the game.
+When you've completed all sequences in the game, you will hear yet another jingle which informs you that you've completed the game.
 
-Then you can reconfigure your settings and try again or turn off the game by long-pressing the top left button. The game can be turned of at any point, even during an active sequence, by long-pressing. 
+Then you can reconfigure your settings and play again, or turn off the game by long-pressing the top left button. The game can be turned of at any point, even during an active sequence, by long-pressing. 
 
 ## Requirements
 **Hardware:**
