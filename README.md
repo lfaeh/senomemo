@@ -57,4 +57,5 @@ Otherwise:
 - connect mp3 player
 - put buttons, pixels and led-strip into correct location
 - make everything look pretty
+<img width="900" alt="20261207_143138~2" src="https://github.com/user-attachments/assets/6d9ef22e-7eea-492d-9ae0-d764f8150f54" />
 
