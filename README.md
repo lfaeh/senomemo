@@ -1,4 +1,4 @@
-# senomemo
+# SenoMemo
 A memory and movement game for seniors.
 
 ## Concept: 
