@@ -7,7 +7,7 @@ A memory and movement game for seniors.
 ## Settings:
 - Language (DE, EN, FR)
 - Mode (direction or colour)
-- Difficulty (I-IV)\
+- Difficulty (I-IV)
 
 ## How to use:
 **Setup:**\
