@@ -38,7 +38,7 @@ Then you can reconfigure your settings and play again, or turn off the game by l
 - 1x led-strip
 - modulino hub
 - a bunch of cables
-- a power source for each Arduino\
+- a power source for each Arduino
 
 ## How to build 
 Ideally don't.
