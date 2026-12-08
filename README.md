@@ -43,8 +43,7 @@ Then you can reconfigure your settings and play again, or turn off the game by l
 ## How to build 
 Ideally don't.
 
-Otherwise:
-
+Otherwise:\
 **Steps:**
 - plug all distance sensors into the corresponding hub slots
 - connect the hub to the secondary arduino (runs projekt_distance.py)
