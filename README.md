@@ -52,7 +52,7 @@ Otherwise:\
 <img width="941" height="681" alt="image" src="https://github.com/user-attachments/assets/fe685b33-20fd-4b61-bd99-8c5716a91a5c" />
 
 **Box/Controls:**
-- daisy-chain all pixels, connect to main ardunio (runs projekt_main.py)
+- daisy-chain all pixels, connect to main arduino (runs projekt_main.py)
 - connect led-strip to arduino
 - connect all buttons to arduino 
 - connect mp3 player to arduino
