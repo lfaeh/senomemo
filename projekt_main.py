@@ -4,9 +4,6 @@ from machine import Pin, UART
 from random import randrange
 from neopixel import NeoPixel
 
-# demit mer d übersicht no hend vo wem mir welles material hend: 
-# 1 Distanz + 1 Pixels von Johanna; 1 Distanz von Lorena, 2x "grove to lil cable" von Livia & Jeannine
-
 # ------------- setting up network ----------------
 import network, espnow
 
