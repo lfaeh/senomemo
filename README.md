@@ -47,14 +47,14 @@ Otherwise:
 
 **Steps:**
 - Plug all distance sensors into the corresponding hub slots
-- connect the hub to the secondary arduino
+- connect the hub to the secondary arduino (runs projekt_distance.py)
 - put the distance sensors undearneath the steps with the holes
 <img width="941" height="681" alt="image" src="https://github.com/user-attachments/assets/fe685b33-20fd-4b61-bd99-8c5716a91a5c" />
 
 **Box:**
 - daisy chain all pixels
 - connect led-strip
-- connect all buttons to arduino
+- connect all buttons to arduino (runs projekt_main.py)
 - connect mp3 player
 - put buttons, pixels and led-strip into correct location
 - make everything look pretty
